@@ -1,10 +1,10 @@
 {
-  "version": "1.5.4",
-  "notes": "Después de la foto puede pasar tu video. En Diseño → «Foto lista» → «Tiempos» elegís cuántos segundos se ve la foto, cuántos el video y qué queda al terminar: vuelve la cámara, o el video sigue hasta que aprieten el botón o hasta que salga la impresa. Los QR y su contador siguen arriba del video; dónde van se elige en la vista nueva «Video». En la consola, un botón pasa el video o muestra la cámara cuando quieras. Y la publicidad (tus redes) se puede ver también «Mientras esperan». Tus eventos y fotos no se tocan.",
-  "url": "https://raw.githubusercontent.com/lovera2025/magic-booth-releases/installers/espejo-magico-1.5.4-setup.exe",
-  "sha256": "a574a3754840fca04137a581515c118767fd67b7a9e1ccc15e20137e96eedd73",
-  "size": 15717462,
+  "version": "1.5.5",
+  "notes": "Las próximas versiones se descargan solas y se instalan al cerrar. Al abrir, el programa consulta si está habilitado; si está en pausa, te avisa. Tus eventos y fotos no se tocan.",
+  "url": "https://raw.githubusercontent.com/lovera2025/magic-booth-releases/installers/espejo-magico-1.5.5-setup.exe",
+  "sha256": "7ff911d784d44ea2794f78ca475d096b40d7178e9888beb514298b8557a159e9",
+  "size": 15728773,
   "mirrors": [
-    "https://github.com/lovera2025/magic-booth-releases/releases/download/v1.5.4/espejo-magico-1.5.4-setup.exe"
+    "https://github.com/lovera2025/magic-booth-releases/releases/download/v1.5.5/espejo-magico-1.5.5-setup.exe"
   ]
 }
